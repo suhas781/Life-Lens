@@ -1,0 +1,165 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f8;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  padding: 2rem;
+  background: #4a90e2;
+  color: white;
+}
+
+.mood-section {
+  padding: 2rem;
+  max-width: 600px;
+  margin: auto;
+}
+
+.mood-picker {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 2rem;
+}
+
+.mood-picker button {
+  font-size: 2rem;
+  background: white;
+  border: 2px solid #ccc;
+  border-radius: 50%;
+  padding: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.mood-picker button:hover {
+  transform: scale(1.2);
+  border-color: #4a90e2;
+}
+.mood-avatar {
+  font-size: 4rem;
+  text-align: center;
+  margin: 1rem 0;
+  transition: transform 0.3s ease;
+}
+
+.mood-message {
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 2rem;
+}
+
+.mood-timeline {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  padding: 1rem;
+  background: #eaeaea;
+  border-radius: 10px;
+}
+
+.mood-timeline span {
+  font-size: 2rem;
+  animation: floatMood 5s linear infinite;
+}
+
+@keyframes floatMood {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+#habitChart {
+  display: none;
+}
+
+.main-content {
+    display: flex;
+    height: calc(100vh - 80px); /* Adjust height considering header */
+    overflow: hidden;
+}
+canvas {
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 8px;
+    background-color: #000;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+:root {
+    --bg-color: #f0f0f0;
+    --text-color: #333;
+    --border-color: #ccc;
+    --panel-bg: #fff;
+    --canvas-bg: #e0e0e0;
+}
+button {
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    background-color: var(--primary-color);
+    color: white;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+button:hover {
+    background-color: #005f99;
+}
+.habit-section {
+  padding: 2rem;
+  max-width: 600px;
+  margin: auto;
+}
+
+.habit-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.habit-list label {
+  background: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.habit-list input:checked + label {
+  background: #c8e6c9;
+  border-color: #4caf50;
+}
+
+#saveHabitsBtn {
+  display: block;
+  margin: 1rem auto;
+  padding: 0.5rem 1.5rem;
+  font-size: 1rem;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.habit-chart-container {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+#habitMessage {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 1rem;
+  font-size: 1.1rem;
+}

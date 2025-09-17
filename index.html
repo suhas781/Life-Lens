@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LifeLens Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>LifeLens Dashboard</h1>
+    <p>Track your mood and habits visually</p>
+  </header>
+
+  <section class="mood-section">
+  <h2>How are you feeling today?</h2>
+  <div class="mood-picker">
+    <button data-mood="😊">😊</button>
+    <button data-mood="😐">😐</button>
+    <button data-mood="😢">😢</button>
+    <button data-mood="😠">😠</button>
+    <button data-mood="😴">😴</button>
+  </div>
+
+  <div class="mood-avatar" id="avatar">🙂</div>
+  <div class="mood-message" id="moodMessage">Select a mood to begin your journey.</div>
+
+  <div class="mood-timeline" id="moodTimeline"></div>
+</section>
+    <section class="habit-section">
+        <h2>Daily Habits</h2>
+        <div class="habit-list">
+        <label><input type="checkbox" id="habitExercise" /> Exercise</label>
+        <label><input type="checkbox" id="habitMeditate" /> Meditate</label>
+        <label><input type="checkbox" id="habitRead" /> Read</label>
+        <label><input type="checkbox" id="habitSleep" /> Sleep 8+ hours</label>
+        </div>
+        <button id="saveHabitsBtn">Save Habits</button>
+        <div class="habit-chart-container">
+        <canvas id="habitChart"></canvas>   
+        </div>
+    </section>
+    
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
